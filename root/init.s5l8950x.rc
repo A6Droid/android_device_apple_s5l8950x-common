@@ -1,0 +1,22 @@
+import /init.usb.rc
+
+on early-init
+	mkdir /mnt/vendor 0755 root root
+	
+on init
+	symlink /sdcard /storage/sdcard0
+	
+on fs
+	mount hfsplus /dev/block/nand0p2 /mnt/ios rw,force
+	mount_all /fstab.s5l8950x
+	
+on post-fs-data
+	setprop vold.post_fs_data_done 1
+	
+on boot
+	ifup lo
+	hostname localhost
+	domainname localdomain
+	
+	setprop ro.hardware.gralloc default
+	setprop debug.sf.nobootanimation 1

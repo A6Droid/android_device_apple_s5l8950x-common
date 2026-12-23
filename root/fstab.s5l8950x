@@ -1,0 +1,5 @@
+# Android fstab file for S5L8950X
+#<src>                             <mnt_point>  <type>  <mnt_flags and options>                              <fs_mgr_flags>
+/mnt/ios/android/system.img        /system      ext4    ro,loop,barrier=1                                    wait
+/mnt/ios/android/userdata.img      /data        ext4    noatime,nosuid,nodev,loop,barrier=1,noauto_da_alloc  wait,check
+/mnt/ios/android/cache.img         /cache       ext4    noatime,nosuid,nodev,loop,barrier=1                  wait,check
