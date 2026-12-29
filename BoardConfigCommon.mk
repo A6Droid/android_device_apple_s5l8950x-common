@@ -33,7 +33,7 @@ BOARD_KERNEL_PAGESIZE := 2048
 BOARD_KERNEL_OFFSET := 0x00008000
 BOARD_RAMDISK_OFFSET := 0x01000000
 BOARD_TAGS_OFFSET := 0x00000100
-BOARD_KERNEL_CMDLINE := androidboot.hardware=s5l8950x console=tty0 earlycon keep_bootcon
+BOARD_KERNEL_CMDLINE := androidboot.hardware=s5l8950x console=tty0 earlyprintk earlycon keep_bootcon loglevel=8
 
 # Partitioning
 BOARD_BOOTIMAGE_PARTITION_SIZE := 33554432
